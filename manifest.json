@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Taglish Fake News Classifier (Local)",
+  "short_name": "Taglish Classifier",
+  "version": "1.0.1",
+  "description": "Classify Taglish text as real/fake using local ONNX model (renshhhh/roberta-fnf-taglish-v1).",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Taglish Fake News Classifier"
+  },
+  "icons": { 
+    "16": "icon16.png", 
+    "48": "icon48.png", 
+    "128": "icon128.png" 
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; connect-src 'self' http://localhost:3000"
+  }
+}
